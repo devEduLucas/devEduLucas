@@ -124,7 +124,7 @@ Academic platform to organize studies, built with Spring Boot and React.
 
 <div align="center">
 
-<img src="./profile-summary-card-output/radical/0-profile-details.svg" width="100%" alt="Profile details"/>
+<img src="./profile-summary-card-output/algolia/0-profile-details.svg" width="100%" alt="Profile details"/>
 
 <img src="./profile-summary-card-output/radical/3-stats.svg" width="49%" alt="GitHub stats"/>
 <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="49%" alt="Most used languages"/>
