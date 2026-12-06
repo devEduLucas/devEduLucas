@@ -108,15 +108,32 @@ Academic platform to organize studies, built with Spring Boot and React.
 
 **Database**
 
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Databases"/>
 
-**DevOps & Tools**
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL"/>
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,vscode,postman,figma&theme=dark" alt="DevOps and tools"/>
+**API & Authentication**
+
+<img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge" alt="REST API"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge" alt="JWT"/>
+
+**DevOps, Cloud & Deployment**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,vercel&theme=dark" alt="DevOps and deployment"/>
+
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge" alt="Railway"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge" alt="Render"/>
+<img src="https://img.shields.io/badge/Aiven-FF4F00?style=for-the-badge" alt="Aiven"/>
+
+**Development Tools & IDEs**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma&theme=dark" alt="Development tools"/>
+
+<img src="https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge" alt="Insomnia"/>
 
 <br>
 
-<sub>Also working with: React Native • Expo • JWT • bcrypt • Railway • Render • Vercel</sub>
+<sub>Also working with: React Native • Expo • bcrypt • TypeScript • Prisma • Spring Boot</sub>
 
 </div>
 
