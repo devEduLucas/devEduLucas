@@ -90,6 +90,7 @@ Academic platform to organize studies, built with Spring Boot and React.
 </tr>
 </table>
 
+
 ## 🛠 Tech Stack
 
 <div align="center">
@@ -100,7 +101,7 @@ Academic platform to organize studies, built with Spring Boot and React.
 
 **Frontend & Mobile**
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" alt="Frontend"/>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" alt="Frontend and Mobile"/>
 
 **Backend**
 
@@ -108,32 +109,32 @@ Academic platform to organize studies, built with Spring Boot and React.
 
 **Database**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Databases"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL and MongoDB"/>
 
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL"/>
+<sub>SQL • NoSQL</sub>
 
 **API & Authentication**
 
-<img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge" alt="REST API"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge" alt="JWT"/>
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman"/>
+<img src="https://cdn.simpleicons.org/insomnia/5849BE" width="48" height="48" alt="Insomnia"/>
+<img src="https://cdn.simpleicons.org/jsonwebtokens/FFFFFF" width="48" height="48" alt="JWT"/>
+
+<sub>REST API • JWT • bcrypt</sub>
 
 **DevOps, Cloud & Deployment**
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,vercel&theme=dark" alt="DevOps and deployment"/>
-
-<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge" alt="Railway"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge" alt="Render"/>
-<img src="https://img.shields.io/badge/Aiven-FF4F00?style=for-the-badge" alt="Aiven"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,vercel&theme=dark" alt="Docker, Kubernetes and Vercel"/>
+<img src="https://cdn.simpleicons.org/railway/FFFFFF" width="48" height="48" alt="Railway"/>
+<img src="https://cdn.simpleicons.org/render/46E3B7" width="48" height="48" alt="Render"/>
+<img src="https://aiven.io/favicon.svg" width="48" height="48" alt="Aiven"/>
 
 **Development Tools & IDEs**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma&theme=dark" alt="Development tools"/>
-
-<img src="https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge" alt="Insomnia"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA and Figma"/>
 
 <br>
 
-<sub>Also working with: React Native • Expo • bcrypt • TypeScript • Prisma • Spring Boot</sub>
+<sub>Also working with: React Native • Expo • TypeScript • Spring Boot • Prisma • Railway • Render • Vercel</sub>
 
 </div>
 
