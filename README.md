@@ -154,7 +154,7 @@ Cloud infrastructure and deployment
 
 <a href="https://github.com/devEduLucas"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/eduardo-lucas-487975366/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn"/></a>
-<a href="mailto:dudu10monster@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email"/></a>
+<a href="mailto:eduardolucasdeoliveira10@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email"/></a>
 
 <br><br>
 
